@@ -1,4 +1,4 @@
-Welcome to the vapoursynht-julek-plugin wiki!
+Welcome to the vapoursynth-julek-plugin wiki!
 
 # Filters
 - [Butteraugli](Butteraugli): A quality metric for lossy image and video compression.
