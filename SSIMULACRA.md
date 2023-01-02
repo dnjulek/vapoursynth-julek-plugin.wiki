@@ -16,7 +16,7 @@ core.julek.SSIMULACRA(vnode reference, vnode distorted [, int feature=0, bool si
 
 - reference, distorted\
     Clips that are used for estimating the psychovisual similarity.\
-    They must be in RGB 8/16/32-bit and must have same dimensions.\
+    They must be in RGB 8/16/32-bit and must have same dimensions.
 
 - feature\
     The psychovisual similarity of the clips will be stored as frame property.\
