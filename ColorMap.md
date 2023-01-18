@@ -14,4 +14,11 @@ core.julek.ColorMap(vnode clip [, int type=20])
 - type\
     Color map type, 22 types are available, can be found in the image below, or in OpenCV doc.
 
+
+
+<details>
+  <summary>ColormapTypes image</summary>
+  
 ![ColormapTypes](https://i.imgur.com/rsJyjAt.png)
+  
+</details>
