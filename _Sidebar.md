@@ -6,3 +6,4 @@
   - [ColorMap](ColorMap)
   - [RFS](RFS)
   - [SSIMULACRA](SSIMULACRA)
+  - [VisualizeDiffs](VisualizeDiffs)
