@@ -1,4 +1,5 @@
 Compare two clips using [ColorMap](ColorMap).
+Example: https://slow.pics/c/FpbOuX0P
 
 ### Usage
 ```python
